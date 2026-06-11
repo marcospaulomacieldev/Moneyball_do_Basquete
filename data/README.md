@@ -7,4 +7,4 @@ Esta pasta contem os dados usados pelo projeto.
 
 O notebook usa o arquivo CSV para evitar dependencia de Google Drive e facilitar a reproducao local.
 
-Os dados foram compilados para fins academicos. Antes de reutilizar a base em outro contexto, verifique os termos das fontes originais.
+Os dados foram compilados para fins academicos e usados apenas como suporte ao desenvolvimento do trabalho.

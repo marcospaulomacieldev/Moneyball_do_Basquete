@@ -56,12 +56,12 @@ O projeto segue as etapas:
 
 O dataset contem estatisticas de jogadores e salarios da NBA 2024-25 compilados para fins academicos. As abas da planilha indicam uso de estatisticas avancadas, estatisticas por jogo e dados salariais.
 
-Antes de reutilizar os dados fora de contexto academico, verifique os termos das fontes originais.
+Este repositorio foi organizado para apresentacao de um projeto academico da disciplina de Ciencia de Dados. O foco e demonstrar o processo de analise, modelagem e interpretacao dos resultados.
 
 ## Resultados
 
 Os resultados completos, graficos e conclusoes estao no notebook e no relatorio final em `docs/relatorio_final.pdf`.
 
-## Licenca
+## Uso academico
 
-O codigo e a documentacao deste repositorio estao sob a licenca MIT. Os dados seguem os termos das respectivas fontes originais.
+Este repositorio foi publicado como registro de um trabalho academico, com finalidade de avaliacao, estudo e portfolio.
